@@ -40,8 +40,8 @@ nav a:hover{border-bottom-color:#8fd0bf}
 .book{display:flex;flex-direction:column;gap:10px}
 .cover{aspect-ratio:2/3;color:#f4f1ea;padding:16px 14px;display:flex;flex-direction:column;justify-content:space-between;border-radius:2px 4px 4px 2px;box-shadow:inset 6px 0 0 rgba(0,0,0,.18),0 1px 2px rgba(0,0,0,.18),0 10px 18px -12px rgba(0,0,0,.45);text-decoration:none;transition:transform .2s}
 a.cover:hover{transform:translateY(-4px)}
-.cover.pic{padding:0;overflow:hidden;background:var(--rule)}
-.cover.pic img{width:100%;height:100%;object-fit:cover}
+.cover.pic{padding:0;overflow:hidden;background:var(--rule);aspect-ratio:auto}
+.cover.pic img{width:100%;height:auto}
 .cover b{font-weight:500;font-size:18px;line-height:1.15;letter-spacing:-.005em}
 .cover span{font:500 11.5px/1.3 "Public Sans",system-ui,sans-serif;opacity:.85}
 .cover hr{border:0;border-top:1px solid currentColor;opacity:.4;margin:10px 0 0;width:36px}
